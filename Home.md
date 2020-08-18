@@ -1,5 +1,11 @@
 # WIKI - Saudox
-### Disciplina: Projeto de Desenvolvimento de Software (Projetão)
+![saudox](https://avatars3.githubusercontent.com/u/64805526?s=200&v=4)
+
+### Sistema para gestão de uma clínica de saúde, com o objetivo de auxiliar o trabalho dos profissionais e possibilitar que os pacientes acompanhem seus atendimendos e seus resultados.
+---
+
+
+**Disciplina: Projeto de Desenvolvimento de Software (Projetão)**
 
 
 *Integrantes:*
