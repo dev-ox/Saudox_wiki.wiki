@@ -17,3 +17,8 @@
 *Orientadora:*
 
 * Professora Thaís Alves Burity Rocha
+
+---
+
+## Links importantes:
+- [Link para projeto no Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2447911)
