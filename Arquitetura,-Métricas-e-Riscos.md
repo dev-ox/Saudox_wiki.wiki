@@ -7,5 +7,5 @@
 - [Métricas_PDF](https://github.com/dev-ox/Saudox_wiki/blob/master/src/M%C3%A9tricas_Saudox.pdf)
 
 ### Riscos
-- [Riscos_Vídeo](https://youtu.be/HmYFpC8hgzU)
-- [Riscos_Tabela](https://github.com/dev-ox/Saudox_wiki/blob/master/src/Saudox_-_Planilha_de_Riscos.ods)
+- [Riscos_Vídeo](https://youtu.be/POKDEFsU9ek)
+- [Riscos_Tabela](https://github.com/dev-ox/Saudox_wiki/blob/master/src/Saudox_-_Planilha_de_Riscos.pdf)
