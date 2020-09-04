@@ -8,4 +8,4 @@
 
 ### Riscos
 [Riscos_Vídeo](#)
-[Riscos_Tabela](#)
+[Riscos_Tabela](https://github.com/dev-ox/Saudox_wiki/blob/master/src/Saudox_-_Planilha_de_Riscos.ods)
