@@ -1,1 +1,11 @@
-- [Métricas](https://github.com/dev-ox/Saudox_wiki/blob/master/src/M%C3%A9tricas_Saudox.pdf)
+
+### Arquitetura
+- [Arquitetura_Vídeo](#)
+
+### Métricas
+- [Métricas_Vídeo](https://youtu.be/Fc2ppLgDA5w)
+- [Métricas_PDF](https://github.com/dev-ox/Saudox_wiki/blob/master/src/M%C3%A9tricas_Saudox.pdf)
+
+### Riscos
+[Riscos_Vídeo](#)
+[Riscos_Tabela](#)
