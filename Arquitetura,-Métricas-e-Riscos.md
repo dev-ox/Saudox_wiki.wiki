@@ -1,6 +1,6 @@
 
 ### Arquitetura
-- [Arquitetura_Vídeo](#)
+- [Arquitetura_Vídeo](https://youtu.be/gPaBMIRLe9I)
 
 ### Métricas
 - [Métricas_Vídeo](https://youtu.be/Fc2ppLgDA5w)
