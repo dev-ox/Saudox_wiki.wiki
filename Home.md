@@ -5,9 +5,9 @@
 ---
 
 ## Sumário:
-1) [Artefatos de Negócio](https://github.com/dev-ox/Saudox_wiki/wiki/Artefatos)
-2) [Tecnologias Utilizadas](https://github.com/dev-ox/Saudox_wiki/wiki/Desenvolvimento)
-3) [Arquitetura, Riscos e Métricas](https://github.com/dev-ox/Saudox_wiki/wiki/Arquitetura,-M%C3%A9tricas-e-Riscos)
+1) [Artefatos de Negócio](https://github.com/dev-ox/Saudox_wiki/wiki/Artefatos-de-Neg%C3%B3cio)
+2) [Tecnologias Utilizadas](https://github.com/dev-ox/Saudox_wiki/wiki/Tecnologias-Utilizadas)
+3) [Arquitetura, Riscos e Métricas](https://github.com/dev-ox/Saudox_wiki/wiki/Arquitetura,--Riscos-e-M%C3%A9tricas)
 4) [Projeto do Banco de Dados](https://github.com/dev-ox/Saudox_wiki/wiki/Banco-de-Dados)
 5) [Prototipação](https://github.com/dev-ox/Saudox_wiki/wiki/Prototipa%C3%A7%C3%A3o)
 
