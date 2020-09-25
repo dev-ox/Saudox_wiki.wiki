@@ -16,15 +16,18 @@
 
 ---
 
-**Este projeto está vinculado a disciplina: Projeto de Desenvolvimento de Software (Projetão) - UFAPE - 2020-3**
+## Este projeto está vinculado a disciplina: Projeto de Desenvolvimento de Software (Projetão)
+- UFAPE - 2020-3
 
-*Integrantes da equipe:*
+### Integrantes da equipe:
 
 * Carlos Antônio
 * Mateus Baltazar
 * Matheus Machado
 
-*Orientadora do projeto:*
+_[Matriz de Competência](https://raw.githubusercontent.com/dev-ox/Saudox_wiki/master/src/matriz_de_competencia.png)_
+
+### Orientadora do projeto:
 
 * Professora Thaís Alves Burity Rocha
 
